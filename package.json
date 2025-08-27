@@ -1,0 +1,18 @@
+{
+  "name": "oracle-promethus",
+  "version": "1.0.0",
+  "description": "An anti-cognitive noise library to purify digital information flows. A project from the legacy of Arifi Razzaq.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "anti-noise",
+    "cognitive-bias",
+    "linguistic-entropy",
+    "razzaq-legacy",
+    "javascript"
+  ],
+  "author": "Arifi Razzaq",
+  "license": "MIT"
+}
